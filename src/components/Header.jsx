@@ -183,10 +183,10 @@ export default function Header() {
                   Let's make something exceptional
                 </p>
                 <a
-                  href="mailto:contact@vajonlineservices.com"
+                  href="mailto:sales@vajonlineservices.com"
                   className="text-xs font-bold text-foreground hover:text-secondary transition-colors"
                 >
-                  contact@vajonlineservices.com
+                  sales@vajonlineservices.com
                 </a>
 
                 {/* Mobile Theme Toggle */}

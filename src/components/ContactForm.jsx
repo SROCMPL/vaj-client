@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, Clock, Phone, MapPin, Send, CheckCircle2, AlertCircle } from "lucide-react";
+import { Mail, Clock, Phone, Send, CheckCircle2, AlertCircle } from "lucide-react";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -142,10 +142,10 @@ export default function ContactForm() {
                     GENERAL INQUIRIES
                   </p>
                   <a
-                    href="mailto:contact@vajonlineservices.com"
+                    href="mailto:sales@vajonlineservices.com"
                     className="text-xs font-bold text-foreground hover:text-primary transition-colors mt-1 block"
                   >
-                    contact@vajonlineservices.com
+                    sales@vajonlineservices.com
                   </a>
                 </div>
               </div>
@@ -173,15 +173,15 @@ export default function ContactForm() {
                     CALL OR WHATSAPP
                   </p>
                   <a
-                    href="tel:+919955668888"
+                    href="tel:+919162961616"
                     className="text-xs font-bold text-foreground hover:text-primary transition-colors mt-1 block"
                   >
-                    +91 99556 68888
+                    +91 91629 61616
                   </a>
                 </div>
               </div>
 
-              <div className="flex items-center gap-3">
+              {/* <div className="flex items-center gap-3">
                 <div className="w-8 h-8 rounded-lg bg-primary/5 flex items-center justify-center border border-primary/10 text-primary shrink-0">
                   <MapPin className="w-4 h-4" />
                 </div>
@@ -193,7 +193,7 @@ export default function ContactForm() {
                     Hinjawadi IT Park, Pune, Maharashtra, IN
                   </p>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
 

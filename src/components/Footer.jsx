@@ -93,7 +93,7 @@ export default function Footer() {
 
           {/* Office Address */}
           <div className="lg:col-span-3">
-            <h4 className="text-[9px] font-black text-text-muted uppercase tracking-widest mb-4">
+            {/* <h4 className="text-[9px] font-black text-text-muted uppercase tracking-widest mb-4">
               Office Address
             </h4>
             <p className="text-[11px] font-bold text-text-muted leading-relaxed mb-3">
@@ -101,9 +101,9 @@ export default function Footer() {
               Phase 1, Hinjawadi IT Park, <br />
               Marunji Road, Pune, <br />
               Maharashtra 411057, IN
-            </p>
+            </p> */}
             <p className="text-[10px] font-bold text-zinc-500 font-sans">
-              Tel: +91 99556 68888
+              Tel: +91 91629 61616
             </p>
           </div>
         </div>
@@ -113,11 +113,14 @@ export default function Footer() {
           <p className="text-[9px] text-zinc-500 font-bold tracking-wider lg:hidden">
             © {currentYear} VAJ ONLINE SERVICES. ALL RIGHTS RESERVED.
           </p>
-          <div className="flex gap-4 text-[9px] text-zinc-500 font-bold uppercase tracking-widest">
-            <a href="#" className="hover:text-primary transition-colors">
+          <div
+            className="invisible flex gap-4 text-[9px] text-zinc-500 font-bold uppercase tracking-widest"
+            aria-hidden="true"
+          >
+            <a href="#" tabIndex={-1} className="hover:text-primary transition-colors">
               Privacy Policy
             </a>
-            <a href="#" className="hover:text-primary transition-colors">
+            <a href="#" tabIndex={-1} className="hover:text-primary transition-colors">
               Terms of Service
             </a>
           </div>
