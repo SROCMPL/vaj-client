@@ -1,11 +1,5 @@
 "use client";
 
-import {
-  InstagramIcon,
-  LinkedinIcon,
-  YoutubeIcon,
-  WhatsappIcon,
-} from "@/components/SocialIcons";
 import { ArrowUp } from "lucide-react";
 import { useState, useEffect } from "react";
 
@@ -91,49 +85,6 @@ export default function Footer() {
                     className="text-[11px] font-bold text-text-muted hover:text-primary transition-colors duration-200"
                   >
                     {link.name}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          {/* Connect Links */}
-          <div className="lg:col-span-2">
-            <h4 className="text-[9px] font-black text-text-muted uppercase tracking-widest mb-4">
-              Connect
-            </h4>
-            <ul className="space-y-2.5">
-              {[
-                {
-                  name: "Instagram",
-                  icon: <InstagramIcon className="w-3 h-3" />,
-                  href: "https://instagram.com",
-                },
-                {
-                  name: "WhatsApp",
-                  icon: <WhatsappIcon className="w-3 h-3" />,
-                  href: "https://whatsapp.com",
-                },
-                {
-                  name: "LinkedIn",
-                  icon: <LinkedinIcon className="w-3 h-3" />,
-                  href: "https://linkedin.com",
-                },
-                {
-                  name: "YouTube",
-                  icon: <YoutubeIcon className="w-3 h-3" />,
-                  href: "https://youtube.com",
-                },
-              ].map((soc) => (
-                <li key={soc.name}>
-                  <a
-                    href={soc.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-[11px] font-bold text-text-muted hover:text-primary transition-colors duration-200"
-                  >
-                    {soc.icon}
-                    {soc.name}
                   </a>
                 </li>
               ))}
